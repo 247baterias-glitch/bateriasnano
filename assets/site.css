@@ -430,3 +430,12 @@ section.stats div:first-child{border-left:0; padding-left:0}
 .rs-wheel{transform-box:fill-box; transform-origin:center}
 .rs-road{height:22px; background:#2A2826 repeating-linear-gradient(90deg, transparent 0 60px, rgba(255,255,255,.75) 60px 100px) center/100% 3px no-repeat; border-top:1px solid #3a3733}
 .road-scene + .light{margin-top:0}
+
+.hero .extras{margin-top:22px}
+.slogan{display:block; border:0; padding-block:0; margin-top:clamp(40px,5vw,72px)}
+.sl-big{font-size:clamp(96px,13vw,200px)}
+.sl-main{color:var(--text); margin-top:clamp(10px,1.2vw,18px); max-width:22em; font-size:clamp(26px,3vw,46px)}
+.slogan + .road-scene{margin-top:clamp(4px,1vw,16px)}
+.brands2{padding-top:clamp(32px,3.5vw,52px)}
+.brands2 .sec-head{margin-bottom:clamp(20px,2.5vw,36px)}
+@media (max-width:640px){.hero .extras{order:3; margin-top:18px} .sl-big{font-size:84px}}
