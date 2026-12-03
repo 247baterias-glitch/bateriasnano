@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css?v=4d1c4ca1">
+<link rel="stylesheet" href="../../assets/site.css?v=862e35e8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -516,7 +516,7 @@
     const sc=document.querySelector('.road-scene'); if(!sc) return;
     const van=sc.querySelector('.rs-van'), car=sc.querySelector('.rs-car'), wheels=van.querySelectorAll('.rs-wheel');
     const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let ticking=false;
+    let ticking=false, lastX=null, mv;
     const draw=()=>{ticking=false;
       const r=sc.getBoundingClientRect(), vh=window.innerHeight;
       let p=reduce?1:(vh - r.top)/(vh*0.65); p=Math.max(0,Math.min(1,p));
@@ -524,8 +524,11 @@
       const end=car.getBoundingClientRect().left - stage.left - van.getBoundingClientRect().width - 18;
       const start=-van.getBoundingClientRect().width*0.9;
       const x=start+(end-start)*(1-Math.pow(1-p,2));
+      if(Math.abs(x-lastX)>0.5){van.classList.add('moving'); clearTimeout(mv); mv=setTimeout(()=>van.classList.remove('moving'),180);}
+      lastX=x;
       van.style.transform='translateX('+x+'px)';
-          };
+      if(p>=0.985) sc.classList.add('arrived'); else if(p<0.95) sc.classList.remove('arrived');
+    };
     const req=()=>{if(!ticking){ticking=true; requestAnimationFrame(draw);}};
     window.addEventListener('scroll',req,{passive:true}); window.addEventListener('resize',req); draw();
   })();

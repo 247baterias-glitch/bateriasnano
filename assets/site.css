@@ -482,6 +482,25 @@ section.stats div:first-child{border-left:0; padding-left:0}
   .hero .extras{margin-top:24px}
 }
 
+.rs-van,.rs-car{filter:none}
+.rs-van img,.rs-car img{display:block; width:100%; height:auto; filter:drop-shadow(0 10px 8px rgba(0,0,0,.45))}
+.rs-van.moving img{animation:rsBounce .32s ease-in-out infinite}
+@keyframes rsBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) rotate(-.4deg)}}
+.rs-light{position:absolute; width:9%; aspect-ratio:1; border-radius:50%; background:#FFA21A; box-shadow:0 0 14px 6px rgba(255,162,26,.75); animation:rsHaz .9s steps(1) infinite; z-index:2}
+.rs-light.l1{left:37%; top:68%}
+.rs-light.l2{left:2%; top:55%}
+@keyframes rsHaz{0%{opacity:1}50%{opacity:.08}}
+.arrived .rs-light{animation:none; background:#FFF6D8; box-shadow:0 0 22px 12px rgba(255,246,200,.85); opacity:1}
+.rs-spark{position:absolute; left:30%; top:6%; width:26%; fill:#F5C518; stroke:#17150F; stroke-width:1; filter:drop-shadow(0 0 10px rgba(245,197,24,.9)); opacity:0; transform:scale(.3) rotate(-15deg); transition:opacity .25s, transform .35s cubic-bezier(.3,1.6,.5,1); z-index:3}
+.arrived .rs-spark{opacity:1; transform:scale(1) rotate(0); animation:rsSpark 1.2s ease-in-out .4s infinite}
+@keyframes rsSpark{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.rs-bubble{position:absolute; right:4%; bottom:104%; white-space:nowrap; background:#fff; color:var(--ink); font-weight:800; font-size:clamp(13px,1.1vw,17px); padding:10px 16px; border-radius:14px; box-shadow:0 10px 24px rgba(0,0,0,.4); opacity:0; transform:translateY(10px) scale(.9); transition:opacity .3s .15s, transform .4s .15s cubic-bezier(.3,1.5,.5,1); z-index:4}
+.rs-bubble::after{content:""; position:absolute; right:28%; top:100%; border:8px solid transparent; border-top-color:#fff}
+.arrived .rs-bubble{opacity:1; transform:none}
+.rs-stage{overflow:visible}
+@media (max-width:640px){.rs-bubble{font-size:12px; padding:7px 10px; right:0}}
+@media (prefers-reduced-motion: reduce){.rs-light,.arrived .rs-spark,.rs-van.moving img{animation:none}}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
