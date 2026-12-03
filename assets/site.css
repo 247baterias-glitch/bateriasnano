@@ -466,6 +466,12 @@ section.stats div:first-child{border-left:0; padding-left:0}
 .hero .extras{margin-top:18px}
 @media (max-width:640px){.hero .perks{order:3; flex-direction:column; gap:10px; margin-top:20px} .hero .extras{order:4}}
 
+.brands2 .slogan{max-width:none; margin-top:clamp(48px,6vw,88px)}
+.brands2 .sl-main{color:var(--ink)}
+.brands2 .sl-big{font-size:clamp(84px,10vw,170px)}
+@media (min-width:1081px){.hero + .road-scene{margin-top:210px}}
+@media (max-width:1080px){.hero + .road-scene{margin-top:36px}}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
