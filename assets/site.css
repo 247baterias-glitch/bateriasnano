@@ -440,6 +440,19 @@ section.stats div:first-child{border-left:0; padding-left:0}
 .brands2 .sec-head{margin-bottom:clamp(20px,2.5vw,36px)}
 @media (max-width:640px){.hero .extras{order:3; margin-top:18px} .sl-big{font-size:84px}}
 
+.hero{padding-bottom:clamp(64px,6vw,96px)}
+.hero .btn-white{margin-top:0}
+.slogan{margin-top:0}
+.slogan + .road-scene{margin-top:0}
+@media (max-width:640px){
+  .hero{padding-bottom:0}
+  .hero .hero-ctas{margin-top:20px}
+  .slogan{margin-top:28px}
+  .rs-stage{height:118px}
+  .rs-van{width:132px}
+  .rs-car{width:118px}
+}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
