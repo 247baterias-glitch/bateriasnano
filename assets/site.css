@@ -501,6 +501,8 @@ section.stats div:first-child{border-left:0; padding-left:0}
 @media (max-width:640px){.rs-bubble{font-size:12px; padding:7px 10px; right:0}}
 @media (prefers-reduced-motion: reduce){.rs-light,.arrived .rs-spark,.rs-van.moving img{animation:none}}
 
+@media (max-width:640px){.rs-car{right:13%; width:125px} .rs-van{width:172px}}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
