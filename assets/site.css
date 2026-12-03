@@ -439,3 +439,56 @@ section.stats div:first-child{border-left:0; padding-left:0}
 .brands2{padding-top:clamp(32px,3.5vw,52px)}
 .brands2 .sec-head{margin-bottom:clamp(20px,2.5vw,36px)}
 @media (max-width:640px){.hero .extras{order:3; margin-top:18px} .sl-big{font-size:84px}}
+
+.catalog{padding-top:clamp(32px,4vw,56px)}
+.filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
+.fchips{display:flex; flex-wrap:wrap; gap:8px}
+.fchip{height:44px; padding:0 18px; border-radius:999px; border:1px solid var(--line-2); background:transparent; color:var(--text); font:700 15px/1 var(--body, inherit); cursor:pointer}
+.fchip[aria-pressed=true]{background:var(--accent); border-color:var(--accent); color:#fff}
+.fside{display:flex; gap:10px; flex-wrap:wrap}
+.fside select,.fside input{height:46px; border-radius:10px; border:1px solid var(--line-2); background:var(--surface); color:var(--text); padding:0 14px; font-size:16px; font-family:inherit}
+.fside input{width:min(340px,80vw)}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+.fcount{color:var(--muted); margin:20px 0 14px; font-size:15px}
+.pgrid{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px}
+.pcard{background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column}
+.pcard[hidden]{display:none}
+.pimg{display:grid; place-items:center; background:#F6F4EF; height:190px; padding:18px}
+.pimg img{max-width:100%; max-height:100%; width:auto; height:auto; transition:transform .25s ease}
+.pcard:hover .pimg img{transform:scale(1.04)}
+.noimg{display:flex; flex-direction:column; align-items:center; gap:10px; color:#8A8478; font-size:13px}
+.noimg img{max-width:150px; max-height:40px}
+.pbody{padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1}
+.ptop{display:flex; align-items:center; justify-content:space-between; gap:10px}
+.plogo{height:22px; width:auto; background:#fff; border-radius:4px; padding:2px 4px}
+.plogo-t{font-weight:800}
+.pmed{font-family:var(--display); font-weight:800; font-style:italic; font-size:20px; color:var(--accent)}
+.pcard h3{margin:0; font-size:16px; line-height:1.3}
+.pcard h3 a{color:var(--text); text-decoration:none}
+.pspec{margin:0; color:var(--muted); font-size:14px; min-height:1.3em}
+.pact{margin-top:auto; display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding-top:8px}
+.pact .btn{min-height:44px; padding:0 16px; font-size:14px}
+.pmore{color:var(--muted); font-size:14px; text-decoration:underline; text-underline-offset:3px}
+.fempty{margin:24px 0; color:var(--muted)}
+.fempty a{color:var(--accent)}
+.pnote{margin:28px 0 0; color:var(--muted); font-size:15px; max-width:52em}
+.crumbs{padding-top:24px; color:var(--muted); font-size:14px}
+.crumbs a{color:var(--muted)}
+.pdp{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:clamp(24px,4vw,64px); padding-top:24px; align-items:start}
+.pdp-img{background:#F6F4EF; border-radius:20px; display:grid; place-items:center; padding:clamp(24px,4vw,56px); min-height:340px; position:sticky; top:110px}
+.pdp-img img{max-width:100%; max-height:420px; width:auto; height:auto}
+.pdp-info{display:flex; flex-direction:column; gap:18px; align-items:flex-start}
+.pdp-info h1{font-size:clamp(34px,3.6vw,56px); line-height:1; margin:0}
+.pdp-lead{margin:0; color:var(--muted); font-size:18px}
+.pdp-perks{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+.pdp-perks li{display:flex; gap:10px; align-items:center}
+.pdp-perks .i{color:var(--accent)}
+.specs{width:100%; border-collapse:collapse; margin-top:6px}
+.specs caption{text-align:left; font-family:var(--display); font-weight:800; text-transform:uppercase; font-size:24px; padding-bottom:8px}
+.specs th,.specs td{text-align:left; padding:12px 0; border-bottom:1px solid var(--line); font-size:16px}
+.specs th{color:var(--muted); font-weight:500; width:48%}
+.pcompat{margin-top:clamp(40px,5vw,72px); max-width:60em}
+.pcompat h2{font-family:var(--display); font-weight:800; text-transform:uppercase; font-size:32px; margin:0 0 10px}
+.pcompat p{color:var(--text); margin:0 0 8px}
+@media (max-width:1080px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))} .pdp{grid-template-columns:1fr} .pdp-img{position:static; min-height:240px}}
+@media (max-width:640px){.pgrid{gap:12px} .pimg{height:130px; padding:12px} .pbody{padding:12px} .pcard h3{font-size:14px} .pact .btn{width:100%} .pmore{display:none} .pmed{font-size:17px} .fside,.fside label,.fside select,.fside input{width:100%}}
