@@ -472,6 +472,9 @@ section.stats div:first-child{border-left:0; padding-left:0}
 @media (min-width:1081px){.hero + .road-scene{margin-top:210px}}
 @media (max-width:1080px){.hero + .road-scene{margin-top:36px}}
 
+.btel{display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:18px; color:var(--ink)!important; text-decoration:none!important}
+.btel .i{color:var(--accent)}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
