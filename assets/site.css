@@ -456,6 +456,10 @@ section.stats div:first-child{border-left:0; padding-left:0}
 
 @media (min-width:1081px){.hero-media .quote{bottom:-200px; left:-20px} .hero{padding-bottom:250px}}
 
+.bat-slide{position:relative}
+.sl-badge{position:absolute; top:14%; left:8%; z-index:3; background:#F5C518; color:#17150F; font-family:var(--display); font-weight:800; font-style:italic; text-transform:uppercase; letter-spacing:.5px; font-size:clamp(18px,1.7vw,26px); line-height:1; padding:10px 16px; border-radius:8px; transform:rotate(-6deg); box-shadow:0 8px 20px rgba(0,0,0,.4)}
+@media (max-width:640px){.sl-badge{font-size:18px; padding:8px 12px; top:12%; left:6%}}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
