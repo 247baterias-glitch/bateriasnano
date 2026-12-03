@@ -475,6 +475,13 @@ section.stats div:first-child{border-left:0; padding-left:0}
 .btel{display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:18px; color:var(--ink)!important; text-decoration:none!important}
 .btel .i{color:var(--accent)}
 
+@media (min-width:1081px){
+  .hero .perks{flex-direction:column; gap:14px; margin-top:30px}
+  .hero .perks li{font-size:clamp(19px,1.45vw,23px); gap:16px; padding:12px 22px 12px 12px; border:1px solid var(--line-2); border-radius:16px; background:rgba(255,255,255,.03); width:fit-content}
+  .hero .perks .i{width:50px; height:50px; padding:12px; border-radius:12px; background:var(--accent); color:#fff; stroke-width:2.2}
+  .hero .extras{margin-top:24px}
+}
+
 .catalog{padding-top:clamp(32px,4vw,56px)}
 .filters{display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center}
 .fchips{display:flex; flex-wrap:wrap; gap:8px}
